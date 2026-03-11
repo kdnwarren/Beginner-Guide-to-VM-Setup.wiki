@@ -1,7 +1,5 @@
 Welcome to the Beginner-Guide-to-VM-Setup wiki!
 
-Here is the updated full blog with a new **Required Downloads and Tools** section built in.
-
 # Beginner Guide to VM Setup for Android Development
 
 ## Introduction
