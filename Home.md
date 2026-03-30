@@ -1,1 +1,1 @@
-Welcome to the Beginner-Guide-to-VM-Setup wiki!
+This wiki contains beginner-friendly guides for setting up an Android development environment with a VM and running an Android app for the first time. Its purpose is to provide clear, step-by-step instructions for the tools, setup, and workflow needed to get started with Android development.
