@@ -1,7 +1,3 @@
-Welcome to the Beginner-Guide-to-VM-Setup wiki!
-
-# Beginner Guide to VM Setup for Android Development
-
 ## Introduction
 
 Setting up a virtual machine, or VM, is a practical way to prepare a clean Android development environment. A VM gives you a separate workspace for your tools, files, and settings, which can reduce software conflicts and make troubleshooting easier. This guide walks through a simple setup process for creating a VM, installing Android tools, documenting the environment in GitHub, and using MIT App Inventor as a beginner-friendly support tool.
